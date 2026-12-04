@@ -20,8 +20,7 @@ $$
 Для $K$ и $V$ формула такая же. Пусть $S(X)=Q(X)^\mathsf T K(X)/\sqrt D$. Тогда $S(XP)=P^\mathsf T S(X)P$. Перестановка строк меняет порядок применения softmax, а перестановка столбцов меняет порядок слагаемых в знаменателе. Поэтому для построчного softmax
 
 $$
-A(XP)=\operatorname{softmax}_{\mathrm{row}}(P^\mathsf T S(X)P)
-     =P^\mathsf T A(X)P.
+A(XP) = \mathrm{softmax}_{\mathrm{row}}(P^\mathsf T S(X)P) = P^\mathsf T A(X)P.
 $$
 
 Выход блока состоит из столбцов $V(X)A(X)^\mathsf T$. Подставим результат:
